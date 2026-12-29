@@ -1,0 +1,9 @@
+project: savantenvs/Astral
+target: fuzz_net
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_net/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_net
+    libfuzzer: true
+    timeout: 5
